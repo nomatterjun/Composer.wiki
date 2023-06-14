@@ -12,6 +12,7 @@
 |Name      |Description                     |Parameters   |
 |----------|--------------------------------|-------------|
 |full      |하나의 Cell로 화면을 꽉 채우는 형태의 Group   |contentInsets, innerGroup|
+|singleFullList|하나의 Cell이 가로를 꽉 채우는 단일 아이템 Group|height, contentInsets, innerGroup|
 |grid      |가로를 꽉 채우는 바둑판 형태의 Group         |contentInsets, height, innerGroup, numberOfItems, spacing|
 |flow      |화면의 너비를 꽉 채우며 가로로 나열되는 아이템들을 담는 Group|contentInsets, height, innerGroup, numberOfItems, spacing|
 |list      |화면의 너비를 꽉 채우며 세로로 나열되는 아이템들을 담는 Group|contentInsets, innerGroup, numberOfItems, spacing, width|
